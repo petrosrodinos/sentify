@@ -6,7 +6,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { LiveMarketIntelligence } from "@/app/pages/home/components/live-market-alerts";
 import { SetupDemo } from "@/app/pages/home/components/setup-demo";
-import { APP_URL } from "@/constants";
+import { APP_URL } from "@/config/environment";
 
 export default function Home() {
   return (
